@@ -12,7 +12,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@groooh/react-native-webify": "file:../../groooh-react-native-webify-0.2.0.tgz",
+    "@groooh/react-native-webify": "^0.2.2",
     "react": "^19.3.1",
     "react-native": "0.89.1",
     "react-native-svg": "^15.16.2"
