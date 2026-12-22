@@ -1,0 +1,2 @@
+F:\Dev\cross-platform-ui\boilerplate\react-native-cli\node_modules\react-native-svg\android\src\main\jni\CMakeLists.txt
+F:\Dev\cross-platform-ui\boilerplate\react-native-cli\node_modules\react-native\ReactAndroid\cmake-utils\default-app-setup\CMakeLists.txt

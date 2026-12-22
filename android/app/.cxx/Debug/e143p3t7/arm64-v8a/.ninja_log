@@ -1,0 +1,24 @@
+# ninja log v5
+21	3948	8195690931571193	CMakeFiles/appmodules.dir/OnLoad.cpp.o	2c37aac6aa5507e
+1	23	0	F:/Dev/cross-platform-ui/boilerplate/react-native-cli/android/app/.cxx/Debug/e143p3t7/arm64-v8a/CMakeFiles/cmake.verify_globs	79869ef115174824
+3678	5030	8195690945369956	rnsvg_autolinked_build/CMakeFiles/react_codegen_rnsvg.dir/afe60e90f75b63ed09306a4e59595fb3/cpp/react/renderer/components/rnsvg/RNSVGImageState.cpp.o	c1670322f9938dac
+3672	4867	8195690943543247	rnsvg_autolinked_build/CMakeFiles/react_codegen_rnsvg.dir/afe60e90f75b63ed09306a4e59595fb3/cpp/react/renderer/components/rnsvg/RNSVGShadowNodes.cpp.o	19b67a8de7573207
+30	3637	8195690931235518	CMakeFiles/reactnative_pch.dir/cmake_pch.hxx.pch	8a3cf02ec67d5c8e
+3642	4667	8195690941657723	CMakeFiles/reactnative_pch.dir/fd053a80c355eeb83ad35ac4a2ef0cd6/node_modules/react-native/ReactAndroid/cmake-utils/precompiled-header/pch-owner.cpp.o	17f9863d151ebfcb
+3731	4765	8195690942660648	rnsvg_autolinked_build/CMakeFiles/react_codegen_rnsvg.dir/8ee480bd2977d911a2f3af1c6e79e135/codegen/jni/react/renderer/components/rnsvg/States.cpp.o	ea35ac9035784fa8
+4667	4968	8195690944051343	libreactnative_pch.a	739d40bb4d4cd664
+3722	4864	8195690943518146	rnsvg_autolinked_build/CMakeFiles/react_codegen_rnsvg.dir/8ee480bd2977d911a2f3af1c6e79e135/codegen/jni/react/renderer/components/rnsvg/ShadowNodes.cpp.o	dee4c8463352a9e2
+3683	5359	8195690948628840	rnsvg_autolinked_build/CMakeFiles/react_codegen_rnsvg.dir/d191f3dd9ce687a1a2d7576fe6e04543/renderer/components/rnsvg/RNSVGLayoutableShadowNode.cpp.o	e3a942ad4f33023c
+3705	5576	8195690950756004	rnsvg_autolinked_build/CMakeFiles/react_codegen_rnsvg.dir/rnsvg.cpp.o	cb92a19b8e5c7b4c
+3653	5642	8195690951458212	rnsvg_autolinked_build/CMakeFiles/react_codegen_rnsvg.dir/a00df8cdedfde487c9895367bc5714ba/react/renderer/components/rnsvg/RNSVGImageShadowNode.cpp.o	53de9eb5e8ce3fe7
+3697	5876	8195690953768450	rnsvg_autolinked_build/CMakeFiles/react_codegen_rnsvg.dir/e2fdde39ad3ec2eeff1f1d48417604da/react/renderer/components/rnsvg/ComponentDescriptors.cpp.o	fbe19a4146d8f9df
+3690	6127	8195690956285531	rnsvg_autolinked_build/CMakeFiles/react_codegen_rnsvg.dir/1254ebd86b6f5b0c7ba39f80279e9695/jni/react/renderer/components/rnsvg/EventEmitters.cpp.o	9ce1ec0801d677b1
+3714	7007	8195690964864163	rnsvg_autolinked_build/CMakeFiles/react_codegen_rnsvg.dir/8ee480bd2977d911a2f3af1c6e79e135/codegen/jni/react/renderer/components/rnsvg/Props.cpp.o	260b7ff0531493e9
+7007	7226	8195690967265010	F:/Dev/cross-platform-ui/boilerplate/react-native-cli/android/app/build/intermediates/cxx/Debug/e143p3t7/obj/arm64-v8a/libreact_codegen_rnsvg.so	b3d66a11b6e2707d
+1	8653	8195690979876651	CMakeFiles/appmodules.dir/F_/Dev/cross-platform-ui/boilerplate/react-native-cli/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	8dcf4c550e1dd097
+8654	8807	8195690983108688	F:/Dev/cross-platform-ui/boilerplate/react-native-cli/android/app/build/intermediates/cxx/Debug/e143p3t7/obj/arm64-v8a/libappmodules.so	6bcc221741beff82
+24	546	8195695894234908	build.ninja	5ffb2e3fccd7950e
+0	17	0	F:/Dev/cross-platform-ui/boilerplate/react-native-cli/android/app/.cxx/Debug/e143p3t7/arm64-v8a/CMakeFiles/cmake.verify_globs	79869ef115174824
+14	3425	8195695928709389	CMakeFiles/appmodules.dir/OnLoad.cpp.o	2c37aac6aa5507e
+8	7477	8195695968470648	CMakeFiles/appmodules.dir/F_/Dev/cross-platform-ui/boilerplate/react-native-cli/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	8dcf4c550e1dd097
+7478	7718	8195695972457230	F:/Dev/cross-platform-ui/boilerplate/react-native-cli/android/app/build/intermediates/cxx/Debug/e143p3t7/obj/arm64-v8a/libappmodules.so	6bcc221741beff82

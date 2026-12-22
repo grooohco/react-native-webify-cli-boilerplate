@@ -1,0 +1,1 @@
+F:\Dev\cross-platform-ui\boilerplate\react-native-cli\android\app\.cxx\Debug\e143p3t7\arm64-v8a\CMakeFiles\reactnative_pch.dir\cmake_pch.hxx

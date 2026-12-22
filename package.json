@@ -1,0 +1,28 @@
+{
+  "name": "webify-rn-cli-boilerplate",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "start": "react-native start",
+    "compile:ui": "npx webify build -i ./src/components -o ./web/src/generated",
+    "web:dev": "npm run compile:ui && npm --prefix web run dev",
+    "web:build": "npm run compile:ui && npm --prefix web run build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@groooh/react-native-webify": "file:../../groooh-react-native-webify-0.2.0.tgz",
+    "react": "^19.3.1",
+    "react-native": "0.89.1",
+    "react-native-svg": "^15.16.2"
+  },
+  "devDependencies": {
+    "@react-native-community/cli": "^21.1.2",
+    "@react-native/babel-preset": "^0.89.1",
+    "@react-native/community-cli-plugin": "^0.89.1",
+    "@react-native/metro-config": "^0.89.1",
+    "@types/react": "^19.2.3",
+    "typescript": "^5.3.3"
+  }
+}
